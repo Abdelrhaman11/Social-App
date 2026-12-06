@@ -1,16 +1,54 @@
-# React + Vite
+# Social App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Live Demo
 
-Currently, two official plugins are available:
+[View Live Demo] : (https://social-app-drab-theta.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Overview
 
-## React Compiler
+Social App is a social media web application built with React.js that allows users to connect and interact with each other through posts, likes, comments, and follow/unfollow features.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The application provides user authentication, personal profiles, and an interactive feed where users can share content and engage with other users. It also includes pagination for browsing posts and form validation to improve the overall user experience.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Authentication:** User registration and login.
+- **User Profiles:** View and manage user profiles.
+- **Posts:** Create and display posts.
+- **Likes & Comments:** Interact with posts through likes and comments.
+- **Follow & Unfollow:** Follow other users and manage connections.
+- **Pagination:** Load and browse posts efficiently.
+- **Form Validation:** Validate user inputs before submission.
+- **Responsive Design:** Responsive interface across different screen sizes.
+
+## Technical Implementation
+
+### Frontend Development
+
+- Built the user interface using **React.js**.
+- Integrated RESTful APIs using **Axios**.
+- Used **React Query** for managing server state and handling API requests.
+- Implemented client-side routing using **React Router**.
+- Managed forms and input validation using **React Hook Form** and **Zod**.
+- Built responsive layouts using **Tailwind CSS** and **HeroUI**.
+- Used **Framer Motion** to add animations and improve user interactions.
+
+## Technologies Used
+
+- **Frontend:** React.js, JavaScript
+- **Routing:** React Router
+- **API Integration:** Axios
+- **Data Fetching & State Management:** TanStack React Query
+- **Forms & Validation:** React Hook Form, Zod
+- **Styling:** Tailwind CSS, HeroUI
+- **Animations:** Framer Motion
+- **Build Tool:** Vite
+
+
+   ```
+
+## My Role
+
+**Frontend Developer**
+
+I was responsible for developing the frontend application, building responsive user interfaces, integrating RESTful APIs, and implementing the main social media features, including authentication, user profiles, posts, likes, comments, and follow/unfollow functionality.
